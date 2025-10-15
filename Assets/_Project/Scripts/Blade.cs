@@ -5,7 +5,7 @@ public class Blade : MonoBehaviour
     public float sliceForce = 5f;
     public float minSliceVelocity = 0.01f;
 
-    private Camera mainCamera;
+    public Camera mainCamera;
     private Collider sliceCollider;
     private TrailRenderer sliceTrail;
 
@@ -51,6 +51,7 @@ public class Blade : MonoBehaviour
         Vector3 position = mainCamera.ScreenToWorldPoint(Input.mousePosition);
         position.z = 0f;
         transform.position = position;
+        Debug.Log(position);
 
         slicing = true;
         sliceCollider.enabled = true;

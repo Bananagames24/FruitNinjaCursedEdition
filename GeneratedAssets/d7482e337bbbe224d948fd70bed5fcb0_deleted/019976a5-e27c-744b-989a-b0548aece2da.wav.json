@@ -1,0 +1,13 @@
+{
+    "asset": "d7482e337bbbe224d948fd70bed5fcb0",
+    "fileName": "019976a5-e27c-744b-989a-b0548aece2da.wav",
+    "prompt": "wakaliwood sounds",
+    "negativePrompt": "a short sound, undetailed",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "a31b2c0e06b3705b162df3c3d4f73bd1",
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false
+}

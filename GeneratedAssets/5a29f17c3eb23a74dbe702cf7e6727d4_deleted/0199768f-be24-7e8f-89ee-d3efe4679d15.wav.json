@@ -1,0 +1,13 @@
+{
+    "asset": "5a29f17c3eb23a74dbe702cf7e6727d4",
+    "fileName": "0199768f-be24-7e8f-89ee-d3efe4679d15.wav",
+    "prompt": "pig screaming long while drowning in water",
+    "negativePrompt": "noise",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "493bba828d5a0c0687b8b801f9ef8f30",
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false
+}

@@ -7,7 +7,6 @@ public class Fruit : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             GetComponent<Collider>().enabled = false;
-            GameManager.Instance.Explode();
         }
     }
 }

@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 [DefaultExecutionOrder(-1)]
 public class GameManager : MonoBehaviour
@@ -9,10 +10,29 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private Blade blade;
     [SerializeField] private Spawner spawner;
-    [SerializeField] private Text scoreText;
-    [SerializeField] private Image fadeImage;
+    [SerializeField] private TextMeshProUGUI lifeText;
+    [SerializeField] private TextMeshProUGUI scoreText;
+    [SerializeField] private GameObject endScreen;
 
+    public int lifes = 3;
     public int score { get; private set; } = 0;
+
+    private void Update()
+    {
+        lifeText.text = lifes.ToString();
+
+        if (lifes <= 0)
+        {
+            blade.enabled = false;
+            spawner.enabled = false;
+            EndGame();
+        }
+    }
+
+    private void EndGame()
+    {
+        endScreen.SetActive(true);
+    }
 
     private void Awake()
     {
@@ -80,49 +100,6 @@ public class GameManager : MonoBehaviour
         {
             highscore = score;
             PlayerPrefs.SetFloat("highscore", highscore);
-        }
-    }
-
-    public void Explode()
-    {
-        blade.enabled = false;
-        spawner.enabled = false;
-
-        StartCoroutine(ExplodeSequence());
-    }
-
-    private IEnumerator ExplodeSequence()
-    {
-        float elapsed = 0f;
-        float duration = 0.5f;
-
-        // Fade to white
-        while (elapsed < duration)
-        {
-            float t = Mathf.Clamp01(elapsed / duration);
-            fadeImage.color = Color.Lerp(Color.clear, Color.white, t);
-
-            Time.timeScale = 1f - t;
-            elapsed += Time.unscaledDeltaTime;
-
-            yield return null;
-        }
-
-        yield return new WaitForSecondsRealtime(1f);
-
-        NewGame();
-
-        elapsed = 0f;
-
-        // Fade back in
-        while (elapsed < duration)
-        {
-            float t = Mathf.Clamp01(elapsed / duration);
-            fadeImage.color = Color.Lerp(Color.white, Color.clear, t);
-
-            elapsed += Time.unscaledDeltaTime;
-
-            yield return null;
         }
     }
 

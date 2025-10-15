@@ -1,0 +1,13 @@
+{
+    "asset": "d7482e337bbbe224d948fd70bed5fcb0",
+    "fileName": "019976ab-0c30-7314-be42-9bef5c1f952a.wav",
+    "prompt": "godzilla deep scream with music",
+    "negativePrompt": "a short sound, undetailed",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "9fc367ec936128f00da2d0edccc66825",
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false
+}

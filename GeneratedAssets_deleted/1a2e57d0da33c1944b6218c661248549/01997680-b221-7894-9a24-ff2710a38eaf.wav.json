@@ -1,0 +1,13 @@
+{
+    "asset": "1a2e57d0da33c1944b6218c661248549",
+    "fileName": "01997680-b221-7894-9a24-ff2710a38eaf.wav",
+    "prompt": "dwarf dying",
+    "negativePrompt": "distorded",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "bcb7a25f5b9940052839b5916c103ec3",
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false
+}

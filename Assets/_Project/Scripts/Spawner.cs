@@ -66,6 +66,9 @@ public class Spawner : MonoBehaviour
 
             float force = Random.Range(minForce, maxForce);
             fruit.GetComponent<Rigidbody>().AddForce(fruit.transform.up * force, ForceMode.Impulse);
+            float randomTorque = Random.Range(-10f, 10f);
+            fruit.GetComponent<Rigidbody>().AddTorque(new Vector3(0, 0, randomTorque), ForceMode.Impulse);
+
 
             yield return new WaitForSeconds(Random.Range(minSpawnDelay, maxSpawnDelay));
         }

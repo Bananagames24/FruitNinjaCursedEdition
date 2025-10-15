@@ -1,0 +1,20 @@
+{
+    "asset": "44455609f59da7b4c8648c964b773fc8",
+    "fileName": "019976b9-4c5a-757c-9382-7a4c4007f229.jpg",
+    "prompt": "evil wizard",
+    "negativePrompt": "",
+    "model": "94c4260f-b988-40e7-b3d3-435b9f449bd0",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "df6942f7a5299778f18ac34b1464a433",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

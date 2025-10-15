@@ -28,11 +28,8 @@ public class Heads : MonoBehaviour
 
         // Enable the sliced fruit
         sliced.SetActive(true);
-        juiceEffect.Play();
+        //juiceEffect.Play();
 
-        // Rotate based on the slice angle
-        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-        sliced.transform.rotation = Quaternion.Euler(0f, 0f, angle);
 
         Rigidbody[] slices = sliced.GetComponentsInChildren<Rigidbody>();
 
@@ -40,7 +37,7 @@ public class Heads : MonoBehaviour
         foreach (Rigidbody slice in slices)
         {
             slice.linearVelocity = fruitRigidbody.linearVelocity;
-            slice.AddForceAtPosition(direction * force, position, ForceMode.Impulse);
+            slice.AddForce(slice.transform.up * force, ForceMode.Impulse);
         }
     }
 

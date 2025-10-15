@@ -1,0 +1,13 @@
+{
+    "asset": "5a29f17c3eb23a74dbe702cf7e6727d4",
+    "fileName": "01997695-38a5-7e90-84be-ac0fee095f1a.wav",
+    "prompt": "dracula asking you for your blood so he can drink it",
+    "negativePrompt": "short",
+    "model": "0ee39b33-2893-4e0f-8c46-0e0bdd4eda85",
+    "modelName": "Text to Sound",
+    "customSeed": -1,
+    "w3CTraceId": "ac16908234eae06b6dabe346096fa155",
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false
+}
