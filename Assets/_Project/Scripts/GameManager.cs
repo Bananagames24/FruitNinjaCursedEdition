@@ -12,7 +12,9 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Spawner spawner;
     [SerializeField] private TextMeshProUGUI lifeText;
     [SerializeField] private TextMeshProUGUI scoreText;
+    [SerializeField] private TextMeshProUGUI EndscoreText;
     [SerializeField] private GameObject endScreen;
+    [SerializeField] private GameObject gameScreen;
 
     public int lifes = 3;
     public int score { get; private set; } = 0;
@@ -23,14 +25,16 @@ public class GameManager : MonoBehaviour
 
         if (lifes <= 0)
         {
-            blade.enabled = false;
-            spawner.enabled = false;
             EndGame();
         }
     }
 
     private void EndGame()
     {
+        blade.enabled = false;
+        spawner.enabled = false;
+        EndscoreText.text = score.ToString();
+        gameScreen.SetActive(false);
         endScreen.SetActive(true);
     }
 
@@ -59,7 +63,7 @@ public class GameManager : MonoBehaviour
         NewGame();
     }
 
-    private void NewGame()
+    public void NewGame()
     {
         Time.timeScale = 1f;
 
@@ -69,7 +73,10 @@ public class GameManager : MonoBehaviour
         spawner.enabled = true;
 
         score = 0;
+        lifes = 3;
         scoreText.text = score.ToString();
+        gameScreen.SetActive(true);
+        endScreen.SetActive(false);
     }
 
     private void ClearScene()
